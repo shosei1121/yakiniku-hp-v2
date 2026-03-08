@@ -1,0 +1,58 @@
+.course-section { padding: 5rem 0; }
+.course-intro { text-align: center; color: #666; font-size: 0.95rem; margin-bottom: 3rem; }
+.course-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; align-items: start; }
+.course-card {
+  background: #fff; border-radius: 16px; overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08); position: relative; transition: transform 0.3s;
+}
+.course-card:hover { transform: translateY(-6px); }
+.course-card.recommended { border: 2px solid #f39c12; transform: scale(1.02); }
+.course-card.recommended:hover { transform: scale(1.02) translateY(-6px); }
+.course-rec-badge {
+  position: absolute; top: 0; right: 1.5rem;
+  background: #f39c12; color: #fff; padding: 0.3rem 1rem;
+  border-radius: 0 0 8px 8px; font-size: 0.8rem; font-weight: 700;
+}
+.course-header { padding: 2rem; text-align: center; border-top: 4px solid; }
+.course-header h3 { font-family: 'Noto Serif JP', serif; font-size: 1.5rem; margin-bottom: 0.5rem; }
+.course-price { font-size: 2rem; font-weight: 900; color: #c0392b; }
+.course-price span { font-size: 0.75rem; font-weight: 400; color: #999; }
+.course-desc { font-size: 0.85rem; color: #888; margin-top: 0.5rem; }
+.course-items { list-style: none; padding: 0 2rem 1rem; }
+.course-items li {
+  padding: 0.5rem 0; font-size: 0.9rem;
+  border-bottom: 1px dashed #eee;
+}
+.course-items li::before { content: '▸ '; color: #c0392b; }
+.course-items li:last-child { border-bottom: none; }
+.course-option-note { text-align: center; font-size: 0.8rem; color: #888; padding: 0 1rem 1rem; }
+.course-btn {
+  display: block; text-align: center; padding: 1rem;
+  color: #fff; font-weight: 500; font-size: 0.95rem; transition: opacity 0.2s;
+}
+.course-btn:hover { opacity: 0.85; }
+
+.drink-options { margin-top: 5rem; }
+.drink-options .section-title-jp { margin-bottom: 2rem; }
+.drink-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+.drink-card {
+  background: #fff; padding: 2rem; border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+.drink-card h4 { font-size: 1rem; margin-bottom: 0.3rem; }
+.drink-price { color: #c0392b; font-weight: 700; font-size: 1.3rem; display: block; margin-bottom: 1rem; }
+.drink-card ul { list-style: none; column-count: 2; }
+.drink-card li { font-size: 0.85rem; color: #666; padding: 0.2rem 0; }
+.drink-card li::before { content: '• '; color: #c0392b; }
+
+.course-notes { margin-top: 4rem; background: #f8f8f8; padding: 2rem; border-radius: 12px; }
+.course-notes h4 { margin-bottom: 1rem; font-size: 1rem; }
+.course-notes ul { list-style: none; }
+.course-notes li { font-size: 0.9rem; color: #666; padding: 0.3rem 0; }
+.course-notes li::before { content: '※ '; color: #c0392b; }
+
+@media (max-width: 900px) {
+  .course-grid { grid-template-columns: 1fr; }
+  .course-card.recommended { transform: none; }
+  .drink-grid { grid-template-columns: 1fr; }
+}

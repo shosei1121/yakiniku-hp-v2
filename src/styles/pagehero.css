@@ -1,0 +1,16 @@
+.page-hero {
+  height: 45vh; min-height: 300px;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  background-size: cover; background-position: center;
+  color: #fff; text-align: center;
+}
+.page-hero h1 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 2.5rem; letter-spacing: 0.15em;
+  text-shadow: 0 2px 15px rgba(0,0,0,0.5);
+}
+.page-hero p {
+  font-size: 0.9rem; letter-spacing: 0.3em;
+  color: rgba(255,255,255,0.7); margin-top: 0.5rem;
+}
