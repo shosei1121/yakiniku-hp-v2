@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/yakiniku-hp-v2/static/css/main.4fef434d.css",
+    "main.js": "/yakiniku-hp-v2/static/js/main.5af5c9c8.js",
+    "index.html": "/yakiniku-hp-v2/index.html",
+    "main.4fef434d.css.map": "/yakiniku-hp-v2/static/css/main.4fef434d.css.map",
+    "main.5af5c9c8.js.map": "/yakiniku-hp-v2/static/js/main.5af5c9c8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4fef434d.css",
+    "static/js/main.5af5c9c8.js"
+  ]
+}
